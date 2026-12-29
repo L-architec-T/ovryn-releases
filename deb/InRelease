@@ -1,0 +1,26 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: all
+Date: Tue, 29 Dec 2026 17:17:29 +0000
+Label: Ovryn
+Origin: Ovryn
+MD5Sum:
+ 407cebc57f1a2015f25ddd0d27418d3c              810 Packages
+ 1d788289edddbf8060192cf0c534d0e1              568 Packages.gz
+SHA1:
+ 6c39423707a2edfff0cc08997459ca3ef2a7f5d4              810 Packages
+ bc1f3f78a0b47f89024c563c7767f00eb4f788d8              568 Packages.gz
+SHA256:
+ 8e72cbf7c63cfd3bc85ed391d36702e1d2c1187c5e6c274b9dd5b44abc741158              810 Packages
+ d4fc881aec63c86f20e6b92fc1320c59c6069110740676c079d0fb867294d79f              568 Packages.gz
+SHA512:
+ 68ce1d8a94bc9b22c82a68483897e9373bca54a45efee32659bb598a68e1f483fb1d049736e49114a614ad1ff03863831e3e8ba23916365444095a7cd69e941c              810 Packages
+ d323335073d681210c83e5c789491487438b5322ab71ade882f303d0027b4cf4e19d159a940cbd164c08f73b7a8db82a02f4fda9781fdcdd2077e17b272f2ae2              568 Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQSGzvJgqK+ambT/Teatm1pJolY0igUCazPrKQAKCRCtm1pJolY0
+iualAP4j5K5NQ2qinxG04JaYlmnr8xDMbXYQjCjqHw50Zy7XpwD9F9dzFvYdGdgh
+TWTe/oTze3Hv7G6N8AidPT1JCKH0BAA=
+=5AsJ
+-----END PGP SIGNATURE-----
