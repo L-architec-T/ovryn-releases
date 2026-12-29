@@ -46,11 +46,11 @@ Installed-Size: 900
 Depends: chromium (>= 140), python3, openssl, xdg-utils, ca-certificates
 Recommends: unattended-upgrades
 Filename: ./ovryn_0.13.7_all.deb
-Size: 313924
-MD5sum: 16cc5866cbc28d4510ea33d59881d59b
-SHA1: 38feb3b1d24f12bec1cbba7897afc0725078da63
-SHA256: 12e75f194d7f1b4d3beb35643866449ae513966fb1d84c4ae131e2dfe377c0ad
-SHA512: ffa182e78198bef63a9a7c2f337bcdf51d6c748ed92c47e8ac764bb6720231a1de7b36a79e53e86a74bc1d7f606bdd50e6e427e09f691afce34204d07ee01d10
+Size: 314168
+MD5sum: 4f5843b44a1a0b5e92e3f9a8b54955c0
+SHA1: b1f6010000d9cbfe0d3e414b5bd98ca6a5227951
+SHA256: b454de2d61425c6f1f710746ffef050b862cb6314f412602317f07ad9f0f02cf
+SHA512: 7f6b38e0cdeec73f72e7d927484e0c65914d3db63323b8e642cadf493d886dc846e7dfbf289e4cb44929962e3a36e8033bccef15fba7d88ff06a68c71071bd99
 Description: Navigateur Ovryn, protection par l'intention du clic
  Navigateur bâti sur le Chromium de Debian : bloque les clics détournés,
  les publicités et les traqueurs, sans compte ni statistiques.
