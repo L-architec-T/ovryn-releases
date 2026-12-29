@@ -2,25 +2,25 @@
 Hash: SHA512
 
 Architectures: all
-Date: Tue, 29 Dec 2026 17:17:29 +0000
+Date: Tue, 29 Dec 2026 18:37:40 +0000
 Label: Ovryn
 Origin: Ovryn
 MD5Sum:
- 407cebc57f1a2015f25ddd0d27418d3c              810 Packages
- 1d788289edddbf8060192cf0c534d0e1              568 Packages.gz
+ b3d236788310f76f7a136c80eddb1ce8             1620 Packages
+ a388709d156862e11d4080c24af02517              771 Packages.gz
 SHA1:
- 6c39423707a2edfff0cc08997459ca3ef2a7f5d4              810 Packages
- bc1f3f78a0b47f89024c563c7767f00eb4f788d8              568 Packages.gz
+ 5dc18595bdcaee39507d9df3fdcd397bdde4fe86             1620 Packages
+ f27c7f2b4b0a8de8ef6707bc191c49b75c99dc76              771 Packages.gz
 SHA256:
- 8e72cbf7c63cfd3bc85ed391d36702e1d2c1187c5e6c274b9dd5b44abc741158              810 Packages
- d4fc881aec63c86f20e6b92fc1320c59c6069110740676c079d0fb867294d79f              568 Packages.gz
+ 56169a1e2ba9fae674655d6355e3bbfe6cd1cbf427901e9ed497dec1ce3a1ca7             1620 Packages
+ 7c28964d81f2daac4ba7e47858139221c795f60d21494b01a13ef7ec45d1cb72              771 Packages.gz
 SHA512:
- 68ce1d8a94bc9b22c82a68483897e9373bca54a45efee32659bb598a68e1f483fb1d049736e49114a614ad1ff03863831e3e8ba23916365444095a7cd69e941c              810 Packages
- d323335073d681210c83e5c789491487438b5322ab71ade882f303d0027b4cf4e19d159a940cbd164c08f73b7a8db82a02f4fda9781fdcdd2077e17b272f2ae2              568 Packages.gz
+ 83738048d1ff78341f7972e75ca5d4901f5b7044833edc8c29cab539576c9adbfb8fc72004b553d50fe3ee3a0ad7a0f9b3f7d3c80d550985b9a327607e438cdf             1620 Packages
+ 3ff7fba0f42705d950eda547789c469514769777b22dd80713b71c2d8e60551111568a206056aaa2a8689f072d24b039b1060f9d2243f70a40ee4eceeb6062f1              771 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQSGzvJgqK+ambT/Teatm1pJolY0igUCazPrKQAKCRCtm1pJolY0
-iualAP4j5K5NQ2qinxG04JaYlmnr8xDMbXYQjCjqHw50Zy7XpwD9F9dzFvYdGdgh
-TWTe/oTze3Hv7G6N8AidPT1JCKH0BAA=
-=5AsJ
+iHUEARYKAB0WIQSGzvJgqK+ambT/Teatm1pJolY0igUCazP99AAKCRCtm1pJolY0
+ijPmAQDMmH+3yN/Cs5T7dryls1tWGwiCVRuAJhAbuFt++TbLmQEA58lCY0OL8Vy0
+0j5NQn7pf51ZZrq1vBK+inI71H/IDwQ=
+=tEfc
 -----END PGP SIGNATURE-----
