@@ -1,16 +1,16 @@
 Architectures: all
-Date: Tue, 29 Dec 2026 18:37:40 +0000
+Date: Tue, 29 Dec 2026 19:16:21 +0000
 Label: Ovryn
 Origin: Ovryn
 MD5Sum:
- b3d236788310f76f7a136c80eddb1ce8             1620 Packages
- a388709d156862e11d4080c24af02517              771 Packages.gz
+ 398e52830655355a914f2ff03da4594b             2430 Packages
+ a8135c27574bfccf95dd0d58fc6e37a4              955 Packages.gz
 SHA1:
- 5dc18595bdcaee39507d9df3fdcd397bdde4fe86             1620 Packages
- f27c7f2b4b0a8de8ef6707bc191c49b75c99dc76              771 Packages.gz
+ e0dca0403cea396c22ac11f02f04ce23cdd7ce60             2430 Packages
+ fe6cabbd498933fd6093cb565f2a5a895a95fea5              955 Packages.gz
 SHA256:
- 56169a1e2ba9fae674655d6355e3bbfe6cd1cbf427901e9ed497dec1ce3a1ca7             1620 Packages
- 7c28964d81f2daac4ba7e47858139221c795f60d21494b01a13ef7ec45d1cb72              771 Packages.gz
+ afb9f71c986592c7524fd07f05b35773b306b8fc686a25f8afc25ca63ef0dcf8             2430 Packages
+ a69fc15ad9140b0d97f049899d76fedce7861b32f0ec439924c478d0696de27b              955 Packages.gz
 SHA512:
- 83738048d1ff78341f7972e75ca5d4901f5b7044833edc8c29cab539576c9adbfb8fc72004b553d50fe3ee3a0ad7a0f9b3f7d3c80d550985b9a327607e438cdf             1620 Packages
- 3ff7fba0f42705d950eda547789c469514769777b22dd80713b71c2d8e60551111568a206056aaa2a8689f072d24b039b1060f9d2243f70a40ee4eceeb6062f1              771 Packages.gz
+ 136d406195cb05c968c2342c5e9957f635637fec231d4eacc2155081db12892cb5ad9abfc03c57342edba6e295d0f77f747211fa75c11d03a7ad2ff0b7d1b18f             2430 Packages
+ 2bcba24fed70f0c6170f76d85f87c2b0c4d633b37c8ccaea253130b1f104e998f450d08032ff084928fedd931a0cc936cef14fe50077e322013bbe5356228f05              955 Packages.gz
