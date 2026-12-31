@@ -2,25 +2,25 @@
 Hash: SHA512
 
 Architectures: all
-Date: Tue, 29 Dec 2026 19:55:08 +0000
+Date: Thu, 31 Dec 2026 13:40:39 +0000
 Label: Ovryn
 Origin: Ovryn
 MD5Sum:
- fe01095d4200ff813977fa4200375bac             2430 Packages
- dc778bcb60d11febe5e0191c660009b6              957 Packages.gz
+ e9cf408ee3ee15cbdc125f3519e03800             2430 Packages
+ 1d7ce93d15fba0510b449ec360283c9e              956 Packages.gz
 SHA1:
- f9176e9fb656ff8d9af0763a2f0f9fe41d3a9bd4             2430 Packages
- 1bc8df10322dba11a20a92f12f744e0726e5396e              957 Packages.gz
+ 9369e3ac58fe3ba3a05f3655e2f80e866dfa58c8             2430 Packages
+ 34b2e3f3c7864eed9b17e1ec6f87f2d75b355bb3              956 Packages.gz
 SHA256:
- 3169bb9db0e4632993ebd5dcf446224e69b16921640e3d9ecf7eecd51ab29058             2430 Packages
- 2fdaa563d93e7433133be8020f6f2623ac96724b5357e5ceedeefe34464fd978              957 Packages.gz
+ 14dfa2bb21671fcaf44105858f15883e5423485818075ecc060647e643174b92             2430 Packages
+ 32f8077556f625294fa0b9c7a9fc4e63d7ff82eeda737f2084f7625aed05574a              956 Packages.gz
 SHA512:
- 85d3cac7466c51d5ed782d3322c159561e6477c30b4e3f141a90057362dcae98f4d446d86dd49d12625dc3c0818c82394389bae1705f5e70491b0aadb9b91e43             2430 Packages
- feb1e2c5d7cc0edbc788e8b315618adb5eecab534d1f00be69f6b7030f5bd8874873de9ae6e38b3a6bc08cbcee128265d4f04c2d5b29a4eeb60090f48a0b84b9              957 Packages.gz
+ 90165abef0c9d84c1b321f83d97d86d7460f3e25863c8e9de0c87f0b641a1a648beefbd2e27dcb2fb5fac7b0385860737ef327bf44c3ecef870e5d318b147a00             2430 Packages
+ 05d6945c6e392fa00746d092366079d6d961e591201110843903687bf7fd3897ad95f4375f399588d3a19e193768449ccaafb7188fc1629b54a265124c8c2b5a              956 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQSGzvJgqK+ambT/Teatm1pJolY0igUCazQQHAAKCRCtm1pJolY0
-iowjAQCtFIKZqjv1l9L4bKAtIgUwyUbDgZwaCx1bpE+ecptYYQD9HrMN2Hk6mOa1
-tWM/q+DQtsdBNRfImbCI9u18l4Wymw0=
-=eGKu
+iHUEARYKAB0WIQSGzvJgqK+ambT/Teatm1pJolY0igUCazZbVwAKCRCtm1pJolY0
+itskAQDyDay4b1kwCfakodYEKuVu4fkGoz1iyvM23ZJHsvmSvgD+Kmaok4cgJd14
+o6q4yorA1ySBD7WRM9i4gS/NKs0XDgg=
+=Ysw+
 -----END PGP SIGNATURE-----
