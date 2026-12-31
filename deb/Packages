@@ -1,24 +1,5 @@
 Package: ovryn
 Architecture: all
-Version: 0.13.7
-Priority: optional
-Section: web
-Maintainer: LarchitecT <larchitect@larchitect.cloud>
-Installed-Size: 900
-Depends: chromium (>= 140), python3, openssl, xdg-utils, ca-certificates
-Recommends: unattended-upgrades
-Filename: ./ovryn_0.13.7_all.deb
-Size: 314168
-MD5sum: 4f5843b44a1a0b5e92e3f9a8b54955c0
-SHA1: b1f6010000d9cbfe0d3e414b5bd98ca6a5227951
-SHA256: b454de2d61425c6f1f710746ffef050b862cb6314f412602317f07ad9f0f02cf
-SHA512: 7f6b38e0cdeec73f72e7d927484e0c65914d3db63323b8e642cadf493d886dc846e7dfbf289e4cb44929962e3a36e8033bccef15fba7d88ff06a68c71071bd99
-Description: Navigateur Ovryn, protection par l'intention du clic
- Navigateur bâti sur le Chromium de Debian : bloque les clics détournés,
- les publicités et les traqueurs, sans compte ni statistiques.
-
-Package: ovryn
-Architecture: all
 Version: 0.15.0
 Priority: optional
 Section: web
@@ -51,6 +32,25 @@ MD5sum: 31c2063fdb8b3a1f26da498a054b73a3
 SHA1: eeb59a82e6008ede020ed23a9665df1ff92d60a3
 SHA256: 06c0882f77019f3fce8256cea15daf631fd0b8836cd1177a6053fee3f2ba233b
 SHA512: 607872b0a7fc053b6a447eec4800443d2963dca2181a46699edfcf0023db8317b276e4b1ad5e49332382947eee248f37653b6a1fbda215e4c259deeb93cdcdeb
+Description: Navigateur Ovryn, protection par l'intention du clic
+ Navigateur bâti sur le Chromium de Debian : bloque les clics détournés,
+ les publicités et les traqueurs, sans compte ni statistiques.
+
+Package: ovryn
+Architecture: all
+Version: 0.16.0
+Priority: optional
+Section: web
+Maintainer: LarchitecT <larchitect@larchitect.cloud>
+Installed-Size: 948
+Depends: chromium (>= 140), python3, openssl, xdg-utils, ca-certificates
+Recommends: unattended-upgrades
+Filename: ./ovryn_0.16.0_all.deb
+Size: 322260
+MD5sum: edd6f5fe9fb744b9dd08da7352280817
+SHA1: 78bc4b0efaffb8a03efe67a15e596c9836998d25
+SHA256: 8d46b0c1c7cc1f22e99baa4cad33b7b34f909b383c3f42e69a83b89dcb1bd954
+SHA512: cf0cdbe97ae763b1ab6613beaa6d9a0cfe62403b921db1ec839d2d8be21d47cfe9cdf0993062f2e076d46b205dff8677f7e53eeb6259962151197c9202587f29
 Description: Navigateur Ovryn, protection par l'intention du clic
  Navigateur bâti sur le Chromium de Debian : bloque les clics détournés,
  les publicités et les traqueurs, sans compte ni statistiques.
