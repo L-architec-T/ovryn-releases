@@ -1,6 +1,6 @@
 {
- "code": 75,
- "name": "0.21.0",
- "url": "https://github.com/L-architec-T/ovryn-releases/releases/download/android-0.21.0-linux-0.16.0/Ovryn-Android-0.21.0.apk",
- "sha256": "3d7e229d55f8cbcb8b1703d62aa137ac30662d7784f4390dfc3896b0fd512aaa"
+ "code": 76,
+ "name": "0.22.0",
+ "url": "https://github.com/L-architec-T/ovryn-releases/releases/download/android-0.22.0-linux-0.16.1/Ovryn-Android-0.22.0.apk",
+ "sha256": "f0fba6633438dd897f9ab74bc37160592068507cc895bb52e7c15ceb32fdde32"
 }
