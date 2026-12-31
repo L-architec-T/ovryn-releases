@@ -1,7 +1,7 @@
 {
  "moteur": "159.0.8154.113",
- "sha256": "5a20f60383f612e4854b113867d701187a43a7847b106791ea0349cafe56de5d",
- "url": "https://github.com/L-architec-T/ovryn-releases/releases/download/android-0.20.4-linux-0.15.1/Ovryn-Windows-0.15.1.exe",
- "numero": 202612311534,
- "version": "0.15.1"
+ "sha256": "1d1df15053e8c611ee8c2a9e5131d34badbf75793c2c8ffeda9a8f5005a20e60",
+ "url": "https://github.com/L-architec-T/ovryn-releases/releases/download/android-0.21.0-linux-0.16.0/Ovryn-Windows-0.16.0.exe",
+ "numero": 202612311615,
+ "version": "0.16.0"
 }
